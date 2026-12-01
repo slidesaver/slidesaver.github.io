@@ -1,0 +1,3 @@
+These font files are subsets of Instrument Serif and Instrument Sans,
+copyright the Instrument Sans/Serif authors, licensed under the SIL Open Font License, Version 1.1.
+See https://openfontlicense.org/ for the full license.
